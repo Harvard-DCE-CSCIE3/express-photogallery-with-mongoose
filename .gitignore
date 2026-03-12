@@ -4,7 +4,10 @@ package-lock.json
 yarn.lock
 
 # Uploaded files (if storing locally)
-public/images/
+public/images/*.jpg
+public/images/*.gif
+public/images/*.jpeg
+public/images/*.png
 
 # Environment variables
 .env
